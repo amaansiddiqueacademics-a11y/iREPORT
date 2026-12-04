@@ -1,7 +1,7 @@
 # Runtime dependencies for the API image. CPU only, no PyTorch.
-fastapi>=0.163.1,<1
-uvicorn[standard]>=0.54.0
-pydantic>=2.14.3,<3
+fastapi>=0.165.0,<1
+uvicorn[standard]>=0.55.0
+pydantic>=2.14.4,<3
 pydantic-settings>=2.16.3
 email-validator>=2.4.0
 sqlalchemy[asyncio]>=2.1.9,<2.2
@@ -11,7 +11,7 @@ argon2-cffi>=25.1.0
 pyjwt>=2.15.1
 python-multipart>=0.0.34
 pillow>=13.0.0
-pillow-heif>=1.8.1
+pillow-heif>=1.9.0
 numpy>=2.5.5
 onnxruntime>=1.32.0
 minio>=7.2.20
