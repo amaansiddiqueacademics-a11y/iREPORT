@@ -1,6 +1,6 @@
 # Runtime dependencies for the API image. CPU only, no PyTorch.
-fastapi>=0.165.2,<1
-uvicorn[standard]>=0.56.0
+fastapi>=0.168.1,<1
+uvicorn[standard]>=0.57.0
 pydantic>=2.14.4,<3
 pydantic-settings>=2.16.4
 email-validator>=2.4.0
